@@ -1,0 +1,14 @@
+# Core testing
+pytest==8.3.3
+selenium==4.25.0
+python-dotenv==1.0.1
+
+# WebDriver manager (otomatis download driver sesuai browser)
+webdriver-manager==4.0.2
+
+# HTTP requests (untuk health check)
+requests==2.32.3
+
+# Optional: reporting
+pytest-html==4.1.1
+pytest-xdist==3.6.1
