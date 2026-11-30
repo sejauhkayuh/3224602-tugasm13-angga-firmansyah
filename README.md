@@ -202,8 +202,8 @@ Lihat hasilnya di tab **Actions**.
 
 ## Author
 
-**Nama** : [Isi Nama Lengkap Anda]  
-**NIM**  : [Isi NIM Anda]  
-**Kelas**: [Isi Kelas Anda]  
+**Nama** : [Angga Firmansyah]  
+**NIM**  : [3224602]  
+**Kelas**: [Reguler Sore]  
 **Mata Kuliah**: Implementasi dan Pengujian Perangkat Lunak (25KD1502)  
 **Institusi**: STMIK Bandung
